@@ -93,8 +93,8 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 112000000, guid: 84fadcc5dd0a4294fad9c3101e622556, type: 2}
-  m_LightingSettings: {fileID: 4890085278179872738, guid: 42c71e9a61f407e449377638b01b7c05, type: 2}
+  m_LightingDataAsset: {fileID: 112000000, guid: a25da64523024f441acb7abd8f8c14ab, type: 2}
+  m_LightingSettings: {fileID: 4890085278179872738, guid: 085e43df195e97347aac5659f4ff50d7, type: 2}
 --- !u!196 &4
 NavMeshSettings:
   serializedVersion: 2
@@ -169,6 +169,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -266,6 +270,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 9d7923f510b478143ba6d52c1a38016e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 9d7923f510b478143ba6d52c1a38016e, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 9d7923f510b478143ba6d52c1a38016e, type: 3}
       propertyPath: m_Name
@@ -379,6 +387,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (28)
@@ -451,6 +463,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -538,6 +554,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (34)
@@ -610,6 +630,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
@@ -846,6 +870,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (90)
@@ -914,6 +942,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -990,6 +1022,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (29)
@@ -1062,6 +1098,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -1138,6 +1178,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: d1291fb79714b3d4796f5ca3b260e2de, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: d1291fb79714b3d4796f5ca3b260e2de, type: 3}
       propertyPath: m_Name
       value: Table (3)
@@ -1212,6 +1256,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (35)
@@ -1284,6 +1332,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
@@ -1668,6 +1720,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (32)
@@ -1740,6 +1796,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -1816,6 +1876,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -19.481
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_Name
       value: Book (2)
@@ -1890,6 +1954,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (34)
@@ -1962,6 +2030,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -2179,6 +2251,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (31)
@@ -2257,6 +2333,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (30)
@@ -2331,6 +2411,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (88)
@@ -2400,6 +2484,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
@@ -2601,6 +2689,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (30)
@@ -2675,6 +2767,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (39)
@@ -2747,6 +2843,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -3043,6 +3143,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (24)
@@ -3128,6 +3232,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 3.928
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_Name
@@ -3234,6 +3342,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (71)
@@ -3335,7 +3447,7 @@ Light:
     serializedVersion: 2
     m_Bits: 4294967295
   m_RenderingLayerMask: 1
-  m_Lightmapping: 4
+  m_Lightmapping: 2
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
   m_BounceIntensity: 0.3
@@ -3431,6 +3543,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (23)
@@ -3503,6 +3619,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -3591,6 +3711,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -1.135
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_Name
       value: Book (4)
@@ -3663,6 +3787,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -3801,6 +3929,18 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 4294967295
       objectReference: {fileID: 0}
+    - target: {fileID: -4830548618574930462, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -4044671773113788389, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -3054754682398020331, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
       propertyPath: m_Name
       value: Plant (1)
@@ -3812,6 +3952,10 @@ PrefabInstance:
     - target: {fileID: 2998320063995617139, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 4294967295
+      objectReference: {fileID: 0}
+    - target: {fileID: 3932287124643443059, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6486861754132561057, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -3888,6 +4032,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_Name
       value: Shelf (9)
@@ -3958,6 +4106,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (82)
@@ -4026,6 +4178,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -4102,6 +4258,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (37)
@@ -4176,6 +4336,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (29)
@@ -4248,6 +4412,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
@@ -4328,6 +4496,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (26)
@@ -4401,6 +4573,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: -19.481
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_Name
@@ -4476,6 +4652,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (23)
@@ -4549,6 +4729,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
@@ -4671,6 +4855,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (45)
@@ -4745,6 +4933,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (24)
@@ -4817,6 +5009,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
@@ -4905,7 +5101,7 @@ Light:
     serializedVersion: 2
     m_Bits: 24576
   m_RenderingLayerMask: 1
-  m_Lightmapping: 4
+  m_Lightmapping: 2
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
   m_BounceIntensity: 0
@@ -5016,6 +5212,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: d1291fb79714b3d4796f5ca3b260e2de, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: d1291fb79714b3d4796f5ca3b260e2de, type: 3}
       propertyPath: m_Name
       value: Table (1)
@@ -5084,6 +5284,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -5160,6 +5364,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -19.481
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_Name
       value: Book (2)
@@ -5234,6 +5442,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (43)
@@ -5306,6 +5518,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -5433,6 +5649,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: ed8bcf7f0eeb8d544a4b39ccff200bf8, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: ed8bcf7f0eeb8d544a4b39ccff200bf8, type: 3}
       propertyPath: m_Name
       value: Carpet (2)
@@ -5500,6 +5720,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -5641,6 +5865,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (35)
@@ -5745,6 +5973,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ed8bcf7f0eeb8d544a4b39ccff200bf8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: ed8bcf7f0eeb8d544a4b39ccff200bf8, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: ed8bcf7f0eeb8d544a4b39ccff200bf8, type: 3}
@@ -5923,6 +6155,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (30)
@@ -5995,6 +6231,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ed8bcf7f0eeb8d544a4b39ccff200bf8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: ed8bcf7f0eeb8d544a4b39ccff200bf8, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: ed8bcf7f0eeb8d544a4b39ccff200bf8, type: 3}
@@ -6122,6 +6362,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (38)
@@ -6194,6 +6438,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -6270,6 +6518,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_Name
       value: Shelf (6)
@@ -6342,6 +6594,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -6418,6 +6674,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (83)
@@ -6486,6 +6746,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -6560,6 +6824,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
@@ -6643,7 +6911,7 @@ MeshRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 647495579}
   m_Enabled: 1
-  m_CastShadows: 1
+  m_CastShadows: 0
   m_ReceiveShadows: 1
   m_DynamicOccludee: 1
   m_StaticShadowCaster: 0
@@ -6744,6 +7012,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (25)
@@ -6816,6 +7088,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -7027,6 +7303,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (30)
@@ -7099,6 +7379,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -7175,6 +7459,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (94)
@@ -7239,6 +7527,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
@@ -7310,6 +7602,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: d1291fb79714b3d4796f5ca3b260e2de, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: d1291fb79714b3d4796f5ca3b260e2de, type: 3}
       propertyPath: m_Name
       value: Table (2)
@@ -7378,6 +7674,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -7454,6 +7754,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (34)
@@ -7526,6 +7830,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -7602,6 +7910,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (92)
@@ -7670,6 +7982,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -7780,6 +8096,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (40)
@@ -7854,6 +8174,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (72)
@@ -7923,6 +8247,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
@@ -8010,6 +8338,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (44)
@@ -8084,6 +8416,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (27)
@@ -8156,6 +8492,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -8263,7 +8603,7 @@ Light:
     serializedVersion: 2
     m_Bits: 4294967295
   m_RenderingLayerMask: 1
-  m_Lightmapping: 4
+  m_Lightmapping: 2
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
   m_BounceIntensity: 0.3
@@ -8393,6 +8733,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_Name
       value: Shelf (9)
@@ -8461,6 +8805,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -8537,6 +8885,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (38)
@@ -8611,6 +8963,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_Name
       value: Shelf (5)
@@ -8680,6 +9036,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
@@ -8780,6 +9140,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -9025,6 +9389,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (38)
@@ -9141,7 +9509,7 @@ Light:
     serializedVersion: 2
     m_Bits: 4294967295
   m_RenderingLayerMask: 1
-  m_Lightmapping: 4
+  m_Lightmapping: 2
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
   m_BounceIntensity: 1.25
@@ -9237,6 +9605,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (31)
@@ -9309,6 +9681,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -9463,6 +9839,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_Name
       value: Shelf (5)
@@ -9531,6 +9911,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -9607,6 +9991,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (37)
@@ -9681,6 +10069,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_Name
       value: Shelf (7)
@@ -9749,6 +10141,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -9825,6 +10221,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (34)
@@ -9897,6 +10297,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -9984,7 +10388,7 @@ MeshRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 897325023}
   m_Enabled: 1
-  m_CastShadows: 1
+  m_CastShadows: 0
   m_ReceiveShadows: 1
   m_DynamicOccludee: 1
   m_StaticShadowCaster: 0
@@ -10083,6 +10487,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -10274,6 +10682,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (33)
@@ -10346,6 +10758,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -10422,6 +10838,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (42)
@@ -10496,6 +10916,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_Name
       value: Shelf (8)
@@ -10566,6 +10990,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_Name
       value: Shelf (9)
@@ -10634,6 +11062,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
@@ -10710,6 +11142,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (40)
@@ -10783,6 +11219,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: -19.481
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_Name
@@ -11042,6 +11482,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (44)
@@ -11116,6 +11560,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -19.481
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_Name
       value: Book (2)
@@ -11188,6 +11636,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
@@ -11469,6 +11921,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
       propertyPath: m_Name
       value: Chair (8)
@@ -11532,6 +11988,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ed8bcf7f0eeb8d544a4b39ccff200bf8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: ed8bcf7f0eeb8d544a4b39ccff200bf8, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: ed8bcf7f0eeb8d544a4b39ccff200bf8, type: 3}
@@ -11607,6 +12067,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: -19.481
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_Name
@@ -11693,6 +12157,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (25)
@@ -11765,6 +12233,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -11841,6 +12313,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (86)
@@ -11909,6 +12385,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -11983,6 +12463,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -12075,6 +12559,18 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 4294967295
       objectReference: {fileID: 0}
+    - target: {fileID: -4830548618574930462, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -4044671773113788389, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -3054754682398020331, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
       propertyPath: m_Name
       value: Plant (4)
@@ -12090,6 +12586,10 @@ PrefabInstance:
     - target: {fileID: 2998320063995617139, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 4294967295
+      objectReference: {fileID: 0}
+    - target: {fileID: 3932287124643443059, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6486861754132561057, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -12154,6 +12654,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -12230,6 +12734,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_Name
       value: Shelf (5)
@@ -12298,6 +12806,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
@@ -12437,6 +12949,18 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 4294967295
       objectReference: {fileID: 0}
+    - target: {fileID: -4830548618574930462, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -4044671773113788389, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -3054754682398020331, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
       propertyPath: m_Name
       value: Plant (3)
@@ -12448,6 +12972,10 @@ PrefabInstance:
     - target: {fileID: 2998320063995617139, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 4294967295
+      objectReference: {fileID: 0}
+    - target: {fileID: 3932287124643443059, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6486861754132561057, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -12590,6 +13118,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (37)
@@ -12664,6 +13196,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (43)
@@ -12736,6 +13272,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
@@ -12842,6 +13382,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (80)
@@ -12910,6 +13454,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -13035,6 +13583,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -13300,6 +13852,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (32)
@@ -13372,6 +13928,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -13448,6 +14008,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (37)
@@ -13520,6 +14084,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -13596,6 +14164,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: ed8bcf7f0eeb8d544a4b39ccff200bf8, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: ed8bcf7f0eeb8d544a4b39ccff200bf8, type: 3}
       propertyPath: m_Name
       value: Carpet (4)
@@ -13660,6 +14232,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
@@ -13729,6 +14305,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
@@ -13864,6 +14444,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 3.928
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_Name
       value: Book (5)
@@ -13936,6 +14520,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -14012,6 +14600,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
       propertyPath: m_Name
       value: Chair (1)
@@ -14080,6 +14672,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -14156,6 +14752,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (33)
@@ -14228,6 +14828,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
@@ -14331,6 +14935,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
       propertyPath: m_Name
       value: Chair (6)
@@ -14412,7 +15020,7 @@ MeshRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1215140741}
   m_Enabled: 1
-  m_CastShadows: 1
+  m_CastShadows: 0
   m_ReceiveShadows: 1
   m_DynamicOccludee: 1
   m_StaticShadowCaster: 0
@@ -14513,6 +15121,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (75)
@@ -14582,6 +15194,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
@@ -14718,6 +15334,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 3.928
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_Name
       value: Book (5)
@@ -14838,20 +15458,28 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1170970068873931921, guid: 692f6e5bdce791d41ba56c71e8ed1556, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1170970068873931921, guid: 692f6e5bdce791d41ba56c71e8ed1556, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 98cca49549e7a584c88514117dba011f, type: 2}
+    - target: {fileID: 2509802017764886665, guid: 692f6e5bdce791d41ba56c71e8ed1556, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2929640277652407947, guid: 692f6e5bdce791d41ba56c71e8ed1556, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2929640277652407947, guid: 692f6e5bdce791d41ba56c71e8ed1556, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 98cca49549e7a584c88514117dba011f, type: 2}
+    - target: {fileID: 3566390031902043909, guid: 692f6e5bdce791d41ba56c71e8ed1556, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3566390031902043909, guid: 692f6e5bdce791d41ba56c71e8ed1556, type: 3}
       propertyPath: 'm_Materials.Array.data[1]'
       value: 
@@ -15438,6 +16066,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (45)
@@ -15510,6 +16142,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -15637,6 +16273,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 14.815
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_Name
       value: Book (3)
@@ -15710,6 +16350,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 14.815
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_Name
@@ -15785,6 +16429,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (91)
@@ -15853,6 +16501,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -16045,7 +16697,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -7511558181221131132, guid: daa9f4764dfd183408cc534a8c62f8a7, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: daa9f4764dfd183408cc534a8c62f8a7, type: 3}
       propertyPath: m_Name
@@ -16211,6 +16863,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: d1291fb79714b3d4796f5ca3b260e2de, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: d1291fb79714b3d4796f5ca3b260e2de, type: 3}
       propertyPath: m_Name
       value: Table (4)
@@ -16324,6 +16980,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (33)
@@ -16396,6 +17056,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -16472,6 +17136,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 14.815
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_Name
       value: Book (3)
@@ -16544,6 +17212,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -16850,6 +17522,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_Name
       value: Shelf (5)
@@ -16918,6 +17594,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -16994,6 +17674,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (24)
@@ -17068,6 +17752,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (37)
@@ -17140,6 +17828,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: d1291fb79714b3d4796f5ca3b260e2de, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: d1291fb79714b3d4796f5ca3b260e2de, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: d1291fb79714b3d4796f5ca3b260e2de, type: 3}
@@ -17269,7 +17961,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -7511558181221131132, guid: daa9f4764dfd183408cc534a8c62f8a7, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: daa9f4764dfd183408cc534a8c62f8a7, type: 3}
       propertyPath: m_Name
@@ -17352,7 +18044,7 @@ MeshRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1419726333}
   m_Enabled: 1
-  m_CastShadows: 1
+  m_CastShadows: 0
   m_ReceiveShadows: 1
   m_DynamicOccludee: 1
   m_StaticShadowCaster: 0
@@ -17455,6 +18147,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -17562,7 +18258,7 @@ Light:
     serializedVersion: 2
     m_Bits: 4294967295
   m_RenderingLayerMask: 1
-  m_Lightmapping: 4
+  m_Lightmapping: 2
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
   m_BounceIntensity: 1.5
@@ -17658,6 +18354,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (43)
@@ -17732,6 +18432,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_Name
       value: Shelf (7)
@@ -17802,6 +18506,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (70)
@@ -17870,6 +18578,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ed8bcf7f0eeb8d544a4b39ccff200bf8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: ed8bcf7f0eeb8d544a4b39ccff200bf8, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: ed8bcf7f0eeb8d544a4b39ccff200bf8, type: 3}
@@ -17991,6 +18703,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
@@ -18231,6 +18947,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (26)
@@ -18303,6 +19023,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -18379,6 +19103,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
       propertyPath: m_Name
       value: Chair (2)
@@ -18451,6 +19179,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -18637,6 +19369,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (44)
@@ -18709,6 +19445,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -18785,6 +19525,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_Name
       value: Shelf (5)
@@ -18853,6 +19597,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: d1291fb79714b3d4796f5ca3b260e2de, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: d1291fb79714b3d4796f5ca3b260e2de, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: d1291fb79714b3d4796f5ca3b260e2de, type: 3}
@@ -18929,6 +19677,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (32)
@@ -19001,6 +19753,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -19077,6 +19833,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
       propertyPath: m_Name
       value: Chair (4)
@@ -19145,6 +19905,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -19221,6 +19985,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (25)
@@ -19294,6 +20062,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 14.815
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_Name
@@ -19374,6 +20146,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (35)
@@ -19446,6 +20222,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -19522,6 +20302,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (85)
@@ -19590,6 +20374,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ed8bcf7f0eeb8d544a4b39ccff200bf8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: ed8bcf7f0eeb8d544a4b39ccff200bf8, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: ed8bcf7f0eeb8d544a4b39ccff200bf8, type: 3}
@@ -19666,6 +20454,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (89)
@@ -19734,6 +20526,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -19885,6 +20681,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (43)
@@ -19957,6 +20757,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -20106,6 +20910,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (41)
@@ -20182,6 +20990,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -20309,6 +21121,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_Name
       value: Shelf (8)
@@ -20377,6 +21193,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
@@ -20583,6 +21403,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (29)
@@ -20657,6 +21481,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (27)
@@ -20729,6 +21557,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -20904,6 +21736,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (41)
@@ -20978,6 +21814,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (23)
@@ -21050,6 +21890,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
@@ -21127,6 +21971,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_Name
       value: Shelf (7)
@@ -21195,6 +22043,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
@@ -21275,6 +22127,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (26)
@@ -21349,6 +22205,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_Name
       value: Shelf (7)
@@ -21417,6 +22277,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -21493,6 +22357,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (25)
@@ -21567,6 +22435,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_Name
       value: Shelf (9)
@@ -21635,6 +22507,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
@@ -21707,6 +22583,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_Name
       value: Shelf (6)
@@ -21775,6 +22655,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
@@ -21933,6 +22817,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (30)
@@ -22007,6 +22895,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: fc0bf767c758aec45a5097fd775d0643, type: 3}
       propertyPath: m_Name
       value: Shelf (5)
@@ -22075,6 +22967,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -22201,20 +23097,28 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1170970068873931921, guid: 692f6e5bdce791d41ba56c71e8ed1556, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1170970068873931921, guid: 692f6e5bdce791d41ba56c71e8ed1556, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 98cca49549e7a584c88514117dba011f, type: 2}
+    - target: {fileID: 2509802017764886665, guid: 692f6e5bdce791d41ba56c71e8ed1556, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2929640277652407947, guid: 692f6e5bdce791d41ba56c71e8ed1556, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2929640277652407947, guid: 692f6e5bdce791d41ba56c71e8ed1556, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 98cca49549e7a584c88514117dba011f, type: 2}
+    - target: {fileID: 3566390031902043909, guid: 692f6e5bdce791d41ba56c71e8ed1556, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3566390031902043909, guid: 692f6e5bdce791d41ba56c71e8ed1556, type: 3}
       propertyPath: 'm_Materials.Array.data[1]'
       value: 
@@ -22296,6 +23200,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 3.928
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_Name
       value: Book (5)
@@ -22369,6 +23277,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 14.815
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_Name
@@ -22553,7 +23465,7 @@ Light:
     serializedVersion: 2
     m_Bits: 4294967295
   m_RenderingLayerMask: 1
-  m_Lightmapping: 4
+  m_Lightmapping: 2
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
   m_BounceIntensity: 0.4
@@ -22665,7 +23577,7 @@ MeshRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1843685792}
   m_Enabled: 1
-  m_CastShadows: 1
+  m_CastShadows: 0
   m_ReceiveShadows: 1
   m_DynamicOccludee: 1
   m_StaticShadowCaster: 0
@@ -22782,6 +23694,18 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 4294967295
       objectReference: {fileID: 0}
+    - target: {fileID: -4830548618574930462, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -4044671773113788389, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -3054754682398020331, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
       propertyPath: m_Name
       value: Plant
@@ -22793,6 +23717,10 @@ PrefabInstance:
     - target: {fileID: 2998320063995617139, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 4294967295
+      objectReference: {fileID: 0}
+    - target: {fileID: 3932287124643443059, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6486861754132561057, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -22875,6 +23803,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: -1.135
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_Name
@@ -23032,6 +23964,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (77)
@@ -23100,6 +24036,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -23176,6 +24116,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (37)
@@ -23248,6 +24192,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -23484,6 +24432,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (28)
@@ -23556,6 +24508,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -23632,6 +24588,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (39)
@@ -23706,6 +24666,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 0f4d294464c50e24bad2df274ed5a62c, type: 3}
       propertyPath: m_Name
       value: Chair (7)
@@ -23773,6 +24737,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: d1291fb79714b3d4796f5ca3b260e2de, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: d1291fb79714b3d4796f5ca3b260e2de, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: d1291fb79714b3d4796f5ca3b260e2de, type: 3}
@@ -23849,6 +24817,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (73)
@@ -23917,6 +24889,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -23991,6 +24967,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -24079,6 +25059,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -1.135
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_Name
       value: Book (4)
@@ -24153,6 +25137,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (36)
@@ -24225,6 +25213,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -24352,6 +25344,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (28)
@@ -24430,6 +25426,18 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 4294967295
       objectReference: {fileID: 0}
+    - target: {fileID: -4830548618574930462, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -4044671773113788389, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -3054754682398020331, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
       propertyPath: m_Name
       value: Plant (2)
@@ -24441,6 +25449,10 @@ PrefabInstance:
     - target: {fileID: 2998320063995617139, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 4294967295
+      objectReference: {fileID: 0}
+    - target: {fileID: 3932287124643443059, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6486861754132561057, guid: e5c6a5083d7b11f4795dccff3c6a112f, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -24510,6 +25522,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -24584,6 +25600,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -24826,6 +25846,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (42)
@@ -24898,6 +25922,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -25023,6 +26051,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (31)
@@ -25108,6 +26140,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: -1.135
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_Name
@@ -25261,6 +26297,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
       value: Books (44)
@@ -25333,6 +26373,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -25409,6 +26453,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 14.815
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 33ab7f8664321324a9444adcb8691a92, type: 3}
       propertyPath: m_Name
       value: Book (3)
@@ -25481,6 +26529,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
@@ -25556,6 +26608,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8b5da33d4d6dffc489400a36eb20f79c, type: 3}
       propertyPath: m_Name
@@ -25650,6 +26706,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Locked Tablet
       objectReference: {fileID: 0}
+    - target: {fileID: 6340703979576913994, guid: a7a2431a58faa654f884df0d201bbae5, type: 3}
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -25714,6 +26774,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3203706701147908657, guid: cc32cd65608657340bdf6af9d88d7a72, type: 3}
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3203706701395383571, guid: cc32cd65608657340bdf6af9d88d7a72, type: 3}
       propertyPath: UseClip
       value: 
@@ -25734,6 +26798,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2067320018}
     m_Modifications:
+    - target: {fileID: 3167567525942794781, guid: 3528cb0d041aa9d4e8aebd57ed981085, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4108215982700125193, guid: 3528cb0d041aa9d4e8aebd57ed981085, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7045138327536076571, guid: 3528cb0d041aa9d4e8aebd57ed981085, type: 3}
       propertyPath: m_RootOrder
       value: 55
@@ -25782,9 +26854,17 @@ PrefabInstance:
       propertyPath: UseClip
       value: 
       objectReference: {fileID: 8300000, guid: 213ec8bb088ba36428f6be56981bfdf9, type: 3}
+    - target: {fileID: 7372360180533367624, guid: 3528cb0d041aa9d4e8aebd57ed981085, type: 3}
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 7678227624601542049, guid: 3528cb0d041aa9d4e8aebd57ed981085, type: 3}
       propertyPath: m_Name
       value: Secret Memo
+      objectReference: {fileID: 0}
+    - target: {fileID: 9215237644694109162, guid: 3528cb0d041aa9d4e8aebd57ed981085, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
